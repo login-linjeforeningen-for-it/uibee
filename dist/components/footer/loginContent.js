@@ -162,7 +162,7 @@ const loginSponsor = { label: {
 const loginSocialLinks = [
 	{
 		title: "Discord",
-		href: "https://discord.gg/login-ntnu",
+		href: "https://discord.gg/H25hHnswFd",
 		icon: /* @__PURE__ */ jsx(Discord, { size: 24 }),
 		hoverClass: "hover:text-[#6571fd]"
 	},

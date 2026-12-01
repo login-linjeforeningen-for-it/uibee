@@ -96,7 +96,7 @@ export const loginSponsor = {
 } as const
 
 export const loginSocialLinks: FooterSocialLink[] = [
-    { title: 'Discord',   href: 'https://discord.gg/login-ntnu',                                       icon: <Discord size={24} />,           hoverClass: 'hover:text-[#6571fd]'                  },
+    { title: 'Discord',   href: 'https://discord.gg/H25hHnswFd',                                       icon: <Discord size={24} />,           hoverClass: 'hover:text-[#6571fd]'                  },
     { title: 'Instagram', href: 'https://www.instagram.com/login_linjeforening/',                       icon: <InstagramIcon size={24} />,                                                           },
     { title: 'Facebook',  href: 'https://facebook.com/LogNTNU',                                         icon: <Facebook size={24} />,          hoverClass: 'hover:text-[#2c87ff]'                  },
     { title: 'LinkedIn',  href: 'https://www.linkedin.com/company/linjeforeningen-login/about',         icon: <Linkedin size={24} />,          hoverClass: 'hover:text-[#1a7bdd]'                  },
